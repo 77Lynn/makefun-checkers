@@ -1,5 +1,9 @@
 # Checkers in 4 KB of Python
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/77Lynn/makefun-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/77Lynn/makefun-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 An English draughts (8x8 checkers, OpenSpiel dialect) engine that fits
 in a single 4,090-byte `main.py`, standard library only. It plays the
 make.fun house ladder through the env at `MAKEFUN_ENV_URL`
@@ -29,4 +33,5 @@ independent reference on 25k positions and asserted equal to the
 env's legal-move lists in live play.
 
 MIT licensed (see LICENSE). Written for make.fun's "The strongest
-checkers engine in 4 KB of Python" bounty.
+checkers engine in 4 KB of Python" bounty:
+https://make.fun/bounty/tiny-checkers-01-run-20261201
